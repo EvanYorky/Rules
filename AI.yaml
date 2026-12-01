@@ -146,3 +146,8 @@ payload:
   - DOMAIN-SUFFIX,launchdarkly.com
   - DOMAIN-SUFFIX,segment.io
   - DOMAIN,cdn.usefathom.com
+
+  # Amplitude 遥测数据采集
+  - DOMAIN,api.amplitude.com
+  - DOMAIN,api2.amplitude.com
+  - DOMAIN,api.eu.amplitude.com
