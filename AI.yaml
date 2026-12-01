@@ -124,6 +124,19 @@ payload:
   - DOMAIN,graph.facebook.com
 
   # ==========================================
+  # Manus / Cue
+  # ==========================================
+  # 官方服务、API、资源域名
+  - DOMAIN-SUFFIX,manus.im
+  - DOMAIN-SUFFIX,manus.ai
+  - DOMAIN-SUFFIX,manuscdn.com
+  - DOMAIN-SUFFIX,manus.space
+  - DOMAIN-SUFFIX,cue.im
+
+  # 从 Stash 活跃连接观察到的专用遥测域名
+  - DOMAIN-SUFFIX,butterfly-effect.dev
+
+  # ==========================================
   # AI 相关第三方公共服务
   # ==========================================
   - DOMAIN-SUFFIX,chorus.sh
