@@ -137,6 +137,9 @@ payload:
   - DOMAIN-SUFFIX,segment.io
   - DOMAIN,cdn.usefathom.com
 
+  # Butterfly Effect（含 Manus 错误监控）
+  - DOMAIN-SUFFIX,butterfly-effect.dev
+
   # Amplitude 遥测数据采集
   - DOMAIN,api.amplitude.com
   - DOMAIN,api2.amplitude.com

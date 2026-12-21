@@ -56,9 +56,6 @@ payload:
   - DOMAIN-SUFFIX,manus.space
   - DOMAIN-SUFFIX,cue.im
 
-  # 从 Stash 活跃连接观察到的专用遥测域名
-  - DOMAIN-SUFFIX,butterfly-effect.dev
-
   # Pickle
   - DOMAIN-SUFFIX,pickle.com
   - DOMAIN-SUFFIX,picklemem.com
