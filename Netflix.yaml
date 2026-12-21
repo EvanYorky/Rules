@@ -46,6 +46,22 @@ payload:
   - IP-CIDR,192.173.64.0/18,no-resolve
   - IP-CIDR,198.38.96.0/19,no-resolve
   - IP-CIDR,198.45.48.0/20,no-resolve
+  # ==========================================
+  # Manus / Cue
+  # ==========================================
+  # 官方服务、API、资源域名
+  - DOMAIN-SUFFIX,manus.im
+  - DOMAIN-SUFFIX,manus.ai
+  - DOMAIN-SUFFIX,manuscdn.com
+  - DOMAIN-SUFFIX,manus.space
+  - DOMAIN-SUFFIX,cue.im
+
+  # 从 Stash 活跃连接观察到的专用遥测域名
+  - DOMAIN-SUFFIX,butterfly-effect.dev
+
+  # Pickle
+  - DOMAIN-SUFFIX,pickle.com
+  - DOMAIN-SUFFIX,picklemem.com
 # Instinct AI
   - DOMAIN-SUFFIX,instinct.com
 # 腾讯新加坡云
