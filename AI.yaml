@@ -8,6 +8,7 @@ payload:
   - DOMAIN-SUFFIX,claude.com
   - DOMAIN-SUFFIX,clau.de
   - DOMAIN-SUFFIX,claude.app
+  - DOMAIN-SUFFIX,ant.dev
   - DOMAIN-SUFFIX,antspace.dev
   - DOMAIN-SUFFIX,claudemcpcontent.com
   - DOMAIN-SUFFIX,claudemcpclient.com
@@ -17,6 +18,7 @@ payload:
   - DOMAIN,servd-anthropic-website.b-cdn.net
   - DOMAIN,anthropic.com.cdn.cloudflare.net
   - DOMAIN,http-intake.logs.us5.datadoghq.com
+  - DOMAIN,o1158394.ingest.us.sentry.io
 
   # 认证 / 内容
   - DOMAIN,anthropic.auth0.com
