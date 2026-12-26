@@ -8,6 +8,7 @@ payload:
   - DOMAIN-SUFFIX,claude.com
   - DOMAIN-SUFFIX,clau.de
   - DOMAIN-SUFFIX,claude.app
+  - DOMAIN-SUFFIX,antspace.dev
   - DOMAIN-SUFFIX,claudemcpcontent.com
   - DOMAIN-SUFFIX,claudemcpclient.com
   - DOMAIN-SUFFIX,claudeusercontent.com
